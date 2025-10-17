@@ -1,0 +1,1 @@
+Developed a dynamic, interactive project timeline using React, TypeScript, CSS animations, and FontAwesome, integrating JSON-driven data to display projects with dates, descriptions, tags, links, and icons. Enhanced usability with responsive design, hover effects, and smooth fade-in/out animations.
